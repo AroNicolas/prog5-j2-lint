@@ -27,7 +27,7 @@ jobs:
 
       - name: Run Pylint
         run: |
-          pylint src/ --rcfile=.pylintrc --fail-under=9.0
+          pylint src/ --rcfile=.pylintrc --fail-under=10.0
 
       - name: Display Pylint score
         if: always()

@@ -1,4 +1,4 @@
-class Wallet:
+class myWallet:
 
     def __init__(self, color, size):
         self.color = color
